@@ -1,0 +1,20 @@
+{
+  "name": "ponte-bus",
+  "version": "0.1.0",
+  "description": "Shared context bus for Claude agents, exposed as an MCP server (flows, messages, tasks).",
+  "type": "module",
+  "bin": { "ponte-bus": "src/index.js" },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "selftest": "node test/selftest.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.1"
+  },
+  "license": "MIT"
+}

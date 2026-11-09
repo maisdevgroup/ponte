@@ -1,0 +1,9 @@
+node_modules/
+*.log
+# local bus state (never commit runtime data)
+ponte-data.json
+*.tmp
+.selftest-data.json
+.smoke-data.json
+.env
+.DS_Store
